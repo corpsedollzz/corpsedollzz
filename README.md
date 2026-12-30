@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./download.jpg" width="100%">
+  <img src="./Dioda Banner !!!.jpg" width="100%">
 </p>
